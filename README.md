@@ -58,7 +58,6 @@ frontend/
 │       │   └── page.js         # Upload page with file handling
 │       └── dashboard/
 │           └── page.js         # Assessment results dashboard
-├── public/                     # Static assets
 ├── package.json               # Dependencies and scripts
 └── README.md                  # This file
 ```
@@ -74,7 +73,7 @@ frontend/
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/PrajnaEP/ai-readiness-score-frontend
 cd frontend
 ```
 
